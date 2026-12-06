@@ -1,161 +1,77 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Homework-7</title>
-    <link rel="stylesheet" href="stylex.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sofia+Sans+Extra+Condensed:ital,wght@0,1..1000;1,1..1000&display=swap"
-      rel="stylesheet"
-    />
+    <title>Домашнее задание №5</title>
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
 
   <body>
-    <header>
-      <nav class="nav" id="nav">
-        <a href="#" class="nav-link nav-link--active">Homepage</a>
-        <a href="#" class="nav-link">About Author</a>
-        <a href="#" class="nav-link">Works</a>
-        <a href="#" class="nav-link">Process</a>
-        <a href="#" class="nav-link">Contacts</a>
-      </nav>
-    </header>
-
     <main>
-      <section class="first-screen" id="first-screen">
-        <div class="container">
-          <div class="first-screen__content">
-            <h1>Design and layout</h1>
-
+      <section class="container">
+        <h1 class="main-title">Форма с использованием псевдоэлементов</h1>
+        <form class="costom-form">
+          <h2 class="secondary-title">
+            Какая-то форма, <br />которая что-то делает:
+          </h2>
+          <fieldset class="fieldset">
+            <legend>Выберите один из вариантов</legend>
             <p>
-              Lorem Ipsum is fish text often used in print and web design. Lorem
-              Ipsum has been the standard "fish" for Latin texts since the early
-              16th century.
+              <label class="label radio-group">
+                <input type="radio" name="variant" value="1" checked />
+                <span class="pseudo"></span>
+                Первый
+              </label>
             </p>
-
-            <button type="button" class="first-screen__button">WRITE ME</button>
-          </div>
-        </div>
-      </section>
-      <section class="about" id="about">
-        <div class="container">
-          <h2>About me</h2>
-          <p>
-            Lorem Ipsum is fish text often used in print and web design. Lorem
-            Ipsum has been the standard "fish" for Latin texts since the early
-            16th century.
-          </p>
-        </div>
-      </section>
-      <section class="projects" id="works">
-        <div class="container projects__list">
-          <article class="project-card">
-            <img
-              src="images/project.svg"
-              alt="project icon"
-              class="project-card__icon"
-            />
-
-            <div class="project-card__info">
-              <h3>40+</h3>
-              <p>projects</p>
-            </div>
-          </article>
-          <article class="project-card">
-            <img
-              src="images/project.svg"
-              alt="project icon"
-              class="project-card__icon"
-            />
-
-            <div class="project-card__info">
-              <h3>40+</h3>
-              <p>projects</p>
-            </div>
-          </article>
-          <article class="project-card">
-            <img
-              src="images/project.svg"
-              alt="project icon"
-              class="project-card__icon"
-            />
-
-            <div class="project-card__info">
-              <h3>40+</h3>
-              <p>projects</p>
-            </div>
-          </article>
-          <article class="project-card">
-            <img
-              src="images/project.svg"
-              alt="project icon"
-              class="project-card__icon"
-            />
-
-            <div class="project-card__info">
-              <h3>40+</h3>
-              <p>projects</p>
-            </div>
-          </article>
-          <article class="project-card">
-            <img
-              src="images/project.svg"
-              alt="project icon"
-              class="project-card__icon"
-            />
-
-            <div class="project-card__info">
-              <h3>40+</h3>
-              <p>projects</p>
-            </div>
-          </article>
-          <article class="project-card">
-            <img
-              src="images/project.svg"
-              alt="project icon"
-              class="project-card__icon"
-            />
-
-            <div class="project-card__info">
-              <h3>40+</h3>
-              <p>projects</p>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section class="process" id="process">
-        <div class="container">
-          <div class="process__content">
-            <h2>How do I work</h2>
             <p>
-              Lorem Ipsum is fish text often used in print and web design. Lorem
-              Ipsum has been the standard "fish" for Latin texts since the early
-              16th century.
+              <label class="label radio-group">
+                <input type="radio" name="variant" value="2" />
+                <span class="pseudo"></span>
+                Второй
+              </label>
             </p>
-          </div>
-
-          <div class="process__video">
-            <img
-              src="images/7cecf9b2aa89d7246db40c5549f821b838c3d622.jpg"
-              alt="video"
-              class="process__image"
-            />
-            <div class="process__overlay"></div>
-            <img src="images/Vector.svg" alt="Play" class="process__play" />
-          </div>
-        </div>
+            <p>
+              <label class="label radio-group">
+                <input type="radio" name="variant" value="3" />
+                <span class="pseudo"></span>
+                Третий
+              </label>
+            </p>
+          </fieldset>
+          <fieldset class="fieldset">
+            <legend>Выберите дополнительные варианты</legend>
+            <p>
+              <label class="label checkbox-group type-1">
+                <input type="checkbox" name="additional" value="some" checked />
+                <span class="pseudo"></span>
+                Какой-то вариант ответа
+              </label>
+            </p>
+            <p>
+              <label class="label checkbox-group type-2">
+                <input
+                  type="checkbox"
+                  name="additional"
+                  value="other"
+                  checked
+                />
+                <span class="pseudo"></span>
+                Другой вариант ответа
+              </label>
+            </p>
+            <p>
+              <label class="label checkbox-group type-3">
+                <input type="checkbox" name="additional" value="more" checked />
+                <span class="pseudo"></span>
+                Ещё вариант ответа
+              </label>
+            </p>
+          </fieldset>
+          <button type="submit" class="btn">Send</button>
+        </form>
       </section>
     </main>
-    <footer class="footer" id="footer">
-      <div class="container">
-        <div class="footer__text">
-          <h3>John Smith</h3>
-          <p>(c) 2018. All rights reserved.</p>
-        </div>
-      </div>
-    </footer>
   </body>
 </html>
