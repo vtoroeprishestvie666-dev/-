@@ -1,0 +1,398 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  background-color: #f9f9f9;
+}
+
+header {
+  width: 100%;
+  margin: 0 auto;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.nav-link--active {
+  font-weight: 500;
+  color: #34547a;
+}
+.first-screen__content h1 {
+  margin: 0 0 20px;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #000000;
+}
+.first-screen__content p {
+  max-width: 540px;
+  margin: 0 0 30px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #727272;
+}
+.first-screen__button {
+  width: 226px;
+  max-width: 100%;
+  height: 59px;
+  background-color: #34547a;
+  color: #ffffff;
+  border: none;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.first-screen__button:hover {
+  background-color: #ffffff;
+  color: #34547a;
+  border: 1px solid #34547a;
+  transition: all 0.3s ease;
+}
+.container {
+  width: 100%;
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.first-screen {
+  min-height: auto;
+  background-color: #eeeff1;
+  padding: 70px 0;
+}
+.about {
+  background-color: #ffffff;
+  padding: 60px 0;
+  text-align: center;
+}
+.about h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #000000;
+}
+.about p {
+  max-width: 540px;
+  margin: 25px auto 0;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  color: #727272;
+}
+
+.projects {
+  background-color: #34547a;
+  padding: 40px 0;
+}
+
+.projects__list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: center;
+  gap: 30px 12px;
+  width: 100%;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 141px;
+  max-width: 100%;
+  height: 50px;
+  color: #ffffff;
+}
+
+.project-card__icon {
+  width: 50px;
+  height: 50px;
+}
+
+.project-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.project-card p {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 164%;
+  color: #ffffff;
+}
+.process {
+  background-color: #eeeff1;
+  padding: 60px 0;
+}
+
+.process__content {
+  max-width: 540px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.process__content h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #000000;
+}
+
+.process__content p {
+  margin: 25px 0 0;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #727272;
+}
+
+.process__video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  position: relative;
+}
+
+.process__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.process__play {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.process__overlay {
+  position: absolute;
+  inset: 0;
+  background-color: #000000a6;
+}
+.footer {
+  height: 140px;
+  background-color: #34547a;
+  padding: 40px 15px;
+}
+
+.footer__text h3 {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.footer__text p {
+  margin: 15px 0 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #ffffff;
+}
+.menu-toggle {
+  display: flex;
+  margin-left: auto;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  width: 30px;
+  height: 22px;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #34547a;
+  border-radius: 2px;
+  transition:
+    transform 0.3s ease,
+    opacity 0.2s ease;
+}
+
+.menu-toggle span:nth-child(1) {
+  transform: translateY(-9px);
+}
+
+.menu-toggle span:nth-child(2) {
+  transform: translateY(0);
+}
+
+.menu-toggle span:nth-child(3) {
+  transform: translateY(9px);
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg);
+}
+
+.nav {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav.active {
+  display: flex;
+  margin-top: 20px;
+}
+@media (min-width: 992px) {
+  header {
+    max-width: 1140px;
+    padding: 78px 15px 0;
+    display: block;
+  }
+
+  .nav {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .nav-link {
+    font-size: 16px;
+  }
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+  }
+  .first-screen {
+    min-height: 700px;
+    padding: 195px 0 0;
+  }
+
+  .first-screen__content h1 {
+    font-size: 48px;
+    line-height: 1.64;
+  }
+
+  .first-screen__content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .about {
+    padding: 100px 0;
+  }
+
+  .about h2 {
+    font-size: 32px;
+  }
+
+  .about p {
+    margin-top: 40px;
+    font-size: 16px;
+  }
+  .projects {
+    min-height: 250px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .projects__list {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0;
+  }
+
+  .project-card {
+    width: 141px;
+    gap: 20px;
+  }
+  .process {
+    padding: 100px 0;
+  }
+
+  .process__content {
+    margin-bottom: 60px;
+  }
+
+  .process__content h2 {
+    font-size: 32px;
+  }
+
+  .process__content p {
+    margin-top: 40px;
+    font-size: 16px;
+  }
+
+  .process__play {
+    width: 100px;
+    height: 100px;
+  }
+  .footer {
+    min-height: 164px;
+    height: 164px;
+    padding: 60px 15px;
+  }
+
+  .footer__text h3 {
+    font-size: 21px;
+  }
+
+  .footer__text p {
+    margin-top: 20px;
+    font-size: 13px;
+  }
+}
